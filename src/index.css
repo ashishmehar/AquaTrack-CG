@@ -1,0 +1,71 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "DM Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-canvas: #F6F5F0;
+  --color-surface: #FFFFFF;
+  --color-surface-muted: #EFEDE6;
+  --color-ink: #141A18;
+  --color-ink-muted: #525E59;
+  --color-ink-subtle: #6E7A75;
+  --color-border-hairline: #E2DFD7;
+  --color-emerald-core: #059669;
+  --color-emerald-deep: #047857;
+  --color-emerald-tint: #ECFDF5;
+  --color-amber-core: #D97706;
+  --color-amber-tint: #FFFBEB;
+  --color-crimson-core: #DC2626;
+  --color-crimson-tint: #FEF2F2;
+  --color-charcoal: #141A18;
+  --color-charcoal-soft: #1E2724;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  h1, h2, h3, .font-display {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for dense operational tables & mobile screen */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #D4D0C5;
+  border-radius: 9999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #B8B3A6;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}

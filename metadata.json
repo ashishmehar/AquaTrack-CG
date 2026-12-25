@@ -1,0 +1,6 @@
+{
+  "name": "AquaTrack CG",
+  "description": "Interactive business-day simulation for packaged drinking-water distribution connecting Owner, Driver, and Supervisor operations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
